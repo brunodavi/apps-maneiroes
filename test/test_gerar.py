@@ -820,6 +820,19 @@ class TestCodebergData(unittest.TestCase):
         self.assertIn("git_atualizado", info)
 
 
+class TestCacheErro(unittest.TestCase):
+    """Erro transitório de coleta não pode virar bloqueio permanente."""
+
+    def test_erro_cache_deve_ser_retentado(self):
+        # caso real: Qcjrcpik3Jk falhou logo após o upload (player sem
+        # shortDescription) e ficou {"erro": true} para sempre, impedindo a
+        # coleta nas rodadas seguintes.
+        self.assertFalse(gerar.deve_pular_erro_cache({"erro": True}))
+
+    def test_entrada_valida_nao_e_pulada(self):
+        self.assertFalse(gerar.deve_pular_erro_cache({"titulo": "x", "descricao": "y"}))
+
+
 class TestSeedAppsExistentes(unittest.TestCase):
     """Regressão: regenerar o catálogo não pode apagar metadados já enriquecidos.
 

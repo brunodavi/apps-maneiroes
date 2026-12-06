@@ -661,6 +661,14 @@ def save_cache(cache):
     save_json(REPO_CACHE_PATH, cache)
 
 
+def deve_pular_erro_cache(info):
+    """Erros de coleta são transitórios (ex.: player instável em vídeo novo).
+
+    Antes isso era tratado como 'falha permanente' e bloqueava o vídeo para
+    sempre; agora a próxima rodada tenta de novo."""
+    return False
+
+
 def load_video_cache():
     return load_json(VIDEO_CACHE_PATH)
 
@@ -1443,8 +1451,19 @@ def main():
         elif vid in vidcache:
             info = vidcache[vid]
             if info.get("erro"):
-                print(f"   pulando {vid} (falha permanente em rodada anterior, use --fresh)")
-                continue
+                if deve_pular_erro_cache(info):
+                    print(f"   pulando {vid} (falha permanente em rodada anterior, use --fresh)")
+                    continue
+                # erro transitório na rodada anterior: tenta buscar de novo
+                info = get_video_info(vid)
+                if info:
+                    vidcache[vid] = info
+                    save_video_cache(vidcache)
+                else:
+                    vidcache[vid] = {"erro": True}
+                    save_video_cache(vidcache)
+                    print(f"   AVISO: sem dados para {vid} ({v['titulo'][:40]})")
+                    continue
         else:
             info = get_video_info(vid)
             if info:
