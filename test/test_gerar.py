@@ -904,6 +904,35 @@ class TestSeedAppsExistentes(unittest.TestCase):
         self.assertIn("repo:github.com/andikachan/takostats", apps)
         self.assertEqual(apps["repo:github.com/andikachan/takostats"]["stars"], 1)
 
+    def test_mescla_duplicatas_mesmo_repo_sem_perder_aparicoes(self):
+        # dois registros no catálogo apontando para o mesmo repo (nomes/épocas
+        # diferentes) não podem ser descartados no seed — senão perde aparição.
+        catalogo = [{
+            "nome": "Limbo",
+            "descricao_repo": "Limbo emulador",
+            "tags": ["emulator"], "stars": 3475, "git_atualizado": "2024-01-01",
+            "idioma": "C", "licenca": "GPL-2.0", "homepage": None,
+            "repo": "https://github.com/limboemu/limbo",
+            "lojas": [], "aparicoes": [{"videoId": "v_new", "titulo": "n", "data": "2023-03-02", "thumbnail": "t"}],
+            "descricao_curta": None, "data_ultima": "2023-03-02", "thumbnail": "t",
+        }, {
+            "nome": "Limbo PC",
+            "descricao_repo": None,
+            "tags": [], "stars": None, "git_atualizado": None,
+            "idioma": None, "licenca": None, "homepage": None,
+            "repo": "https://github.com/limboemu/limbo",
+            "lojas": [], "aparicoes": [{"videoId": "v_old", "titulo": "o", "data": "2020-11-20", "thumbnail": "t2"}],
+            "descricao_curta": None, "data_ultima": "2020-11-20", "thumbnail": "t2",
+        }]
+        apps, by_base = gerar.seed_apps_from_catalog(catalogo)
+        e = apps.get("repo:github.com/limboemu/limbo")
+        self.assertIsNotNone(e)
+        vids = {a["videoId"] for a in e["aparicoes"]}
+        self.assertEqual(vids, {"v_new", "v_old"})
+        # metadados enriquecidos preservados
+        self.assertEqual(e["stars"], 3475)
+        self.assertEqual(e["descricao_repo"], "Limbo emulador")
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

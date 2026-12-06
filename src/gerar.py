@@ -599,9 +599,29 @@ def seed_apps_from_catalog(apps_list):
                 urls.append(u)
         repos = [u for u in urls if classify_url(u) == "repo"]
         key = app_key(base, urls) if repos else ("nome:" + nbase)
-        if key not in apps:
+
+        if key in apps:
+            # duplicata (mesmo repo/nome): mescla aparições e preenche lacunas
+            ex = apps[key]
+            seen_vids = {ap.get("videoId") for ap in ex.get("aparicoes") or []}
+            for ap in (e.get("aparicoes") or []):
+                if ap.get("videoId") not in seen_vids:
+                    ex.setdefault("aparicoes", []).append(ap)
+                    seen_vids.add(ap.get("videoId"))
+            for f in ("repo", "descricao_repo", "tags", "stars", "git_atualizado",
+                      "idioma", "licenca", "homepage", "descricao_curta", "origem_repo"):
+                if not ex.get(f) and e.get(f):
+                    ex[f] = e[f]
+            existentes = {(l.get("tipo"), l.get("url")) for l in (ex.get("lojas") or [])}
+            for l in (e.get("lojas") or []):
+                k2 = (l.get("tipo"), l.get("url"))
+                if k2 not in existentes:
+                    ex.setdefault("lojas", []).append(l)
+                    existentes.add(k2)
+        else:
             apps[key] = e
-        by_base.setdefault(nbase, e)
+        # by_base sempre aponta para a entrada canônica (mesclada)
+        by_base.setdefault(nbase, apps[key])
     return apps, by_base
 
 
