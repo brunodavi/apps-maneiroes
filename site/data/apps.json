@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T22:35:32Z",
+ "atualizado": "2026-12-06T11:36:15Z",
  "canal": {
   "nome": "VegaData",
   "id": "UCd2FHKnQ3ymrNhdsV9J0VmA",
@@ -816,6 +816,363 @@
   }
  ],
  "apps": [
+  {
+   "nome": "cl0udly",
+   "descricao_curta": "Open source",
+   "descricao_repo": "cl0udly: OpenCode right on your Android phone. A full OpenCode server in the phone, charts and pictures in replies, artifacts, agent teams, skills, GitHub, phone tools. By almost. Unofficial client, beta.",
+   "tags": [
+    "ai-agent",
+    "android",
+    "jetpack-compose",
+    "opencode",
+    "proot",
+    "ai-coding-assistant",
+    "android-app",
+    "kotlin"
+   ],
+   "stars": 96,
+   "git_atualizado": "2026-12-03",
+   "idioma": "Kotlin",
+   "licenca": "MIT",
+   "homepage": "https://almost-apps.vercel.app/en/download/cl0udly",
+   "repo": "https://github.com/mistqkw/cl0udly-mobile",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 134
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "TextGrab",
+   "descricao_curta": "Open source",
+   "descricao_repo": "Copy anything on screen, on-device OCR for Android.",
+   "tags": [],
+   "stars": 188,
+   "git_atualizado": "2026-12-04",
+   "idioma": "Kotlin",
+   "licenca": "MIT",
+   "homepage": null,
+   "repo": "https://github.com/AhmetCanArslan/TextGrab",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 939
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Tessera",
+   "descricao_curta": "Open source",
+   "descricao_repo": "Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.",
+   "tags": [
+    "android",
+    "chroot",
+    "jetpack-compose",
+    "linux",
+    "material-you",
+    "proot",
+    "termux",
+    "android-app",
+    "debian",
+    "linux-apps",
+    "linux-on-android",
+    "tessera"
+   ],
+   "stars": 393,
+   "git_atualizado": "2026-11-24",
+   "idioma": "Kotlin",
+   "licenca": "GPL-3.0",
+   "homepage": "https://daryandev.me/tessera-linux/",
+   "repo": "https://github.com/daryan044/tessera-linux",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 398
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Supernova Launcher",
+   "descricao_curta": "Open source",
+   "descricao_repo": "Open source alternative to Nova launcher.",
+   "tags": [
+    "android-app",
+    "cutomization",
+    "homescreen",
+    "homescreen-widgets",
+    "launcher",
+    "launcher-application",
+    "nova-launcher",
+    "nova-launcher-alternative"
+   ],
+   "stars": 401,
+   "git_atualizado": "2026-12-06",
+   "idioma": "Kotlin",
+   "licenca": "AGPL-3.0",
+   "homepage": "https://f-droid.org/packages/com.supernova.launcher/",
+   "repo": "https://github.com/tanujnotes/Supernova",
+   "lojas": [
+    {
+     "tipo": "loja:fdroid",
+     "url": "https://f-droid.org/packages/com.supernova.launcher"
+    }
+   ],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 1148
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Porter",
+   "descricao_curta": "Open source, alternativa ao Shizuku",
+   "descricao_repo": "ADB access for your apps. A minimal, maintained Shizuku fork.",
+   "tags": [],
+   "stars": 388,
+   "git_atualizado": "2026-12-05",
+   "idioma": "Kotlin",
+   "licenca": "Apache-2.0",
+   "homepage": "https://porter.darken.eu",
+   "repo": "https://github.com/d4rken-org/porter",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 845
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "OnePort",
+   "descricao_curta": null,
+   "descricao_repo": null,
+   "tags": [],
+   "stars": 60,
+   "git_atualizado": "2026-11-12",
+   "idioma": "Java",
+   "licenca": "NOASSERTION",
+   "homepage": null,
+   "repo": "https://github.com/StevenSteel7/OnePort",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 1216
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Nudge",
+   "descricao_curta": "Open source, recursos adicionais com Shizuku",
+   "descricao_repo": "An app that shows edge pops/animation for side buttons, a redesigned volume slider, actions & modes panels, and edge handles inspired by a concept design is now a reality",
+   "tags": [],
+   "stars": 237,
+   "git_atualizado": "2026-11-28",
+   "idioma": "Kotlin",
+   "licenca": "GPL-3.0",
+   "homepage": null,
+   "repo": "https://github.com/DarkAspect1/Nudge-Edge",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 290
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Lumen",
+   "descricao_curta": "Open source",
+   "descricao_repo": "A photo gallery for Android with the smart features of Google Photos and iPhone Photos. Nothing leaves your phone.",
+   "tags": [
+    "android",
+    "degoogled",
+    "gallery",
+    "jetpack-compose",
+    "kotlin",
+    "on-device-ai",
+    "photos",
+    "privacy"
+   ],
+   "stars": 283,
+   "git_atualizado": "2026-12-04",
+   "idioma": "Kotlin",
+   "licenca": "Apache-2.0",
+   "homepage": "https://lumen-photos.app",
+   "repo": "https://github.com/subhashhhhhh/Lumen",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 516
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Libreon",
+   "descricao_curta": "Open source",
+   "descricao_repo": "Work freely. A private, fully offline office suite for Android: no ads, no accounts, no trackers, no AI.",
+   "tags": [],
+   "stars": 135,
+   "git_atualizado": "2026-12-04",
+   "idioma": "Kotlin",
+   "licenca": "GPL-3.0",
+   "homepage": null,
+   "repo": "https://github.com/jainiakhil/Libreon",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 765
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Expressive Weather",
+   "descricao_curta": "Open source",
+   "descricao_repo": "Beautiful, private weather app for Android with 9 interactive widgets. Material 3 Expressive, no ads, no tracking, no Google services.",
+   "tags": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "material-you",
+    "material3",
+    "open-meteo",
+    "privacy",
+    "weather",
+    "weather-app",
+    "widgets"
+   ],
+   "stars": 35,
+   "git_atualizado": "2026-11-27",
+   "idioma": "Kotlin",
+   "licenca": "NOASSERTION",
+   "homepage": "https://github.com/visiuun/expressive-weather/releases/latest",
+   "repo": "https://github.com/visiuun/expressive-weather",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 353
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "BandLock",
+   "descricao_curta": "Open source, recursos adicionais com Shizuku",
+   "descricao_repo": "Keep Android on fast 5 GHz / 6 GHz Wi-Fi instead of slow 2.4 GHz with the same name. Smart roaming, automatic fallback, no root, no ads. Open source.",
+   "tags": [
+    "5ghz",
+    "6ghz",
+    "android",
+    "android-app",
+    "bssid",
+    "jetpack-compose",
+    "kotlin",
+    "material3",
+    "mesh-wifi",
+    "no-root",
+    "open-source",
+    "privacy"
+   ],
+   "stars": 78,
+   "git_atualizado": "2026-12-06",
+   "idioma": "Kotlin",
+   "licenca": "MIT",
+   "homepage": "http://bandlock.bridgeapi.top/",
+   "repo": "https://github.com/nourddinak/BandLock",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 999
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "ASoftware iOS",
+   "descricao_curta": "Open source (menos o sistema obviamente)",
+   "descricao_repo": "iOS in an Android app on a stock, locked phone (QEMU + a native EL0 engine). Companion of ASoftware iOS for Windows.",
+   "tags": [],
+   "stars": 372,
+   "git_atualizado": "2026-11-29",
+   "idioma": "Java",
+   "licenca": "MIT",
+   "homepage": "https://asoftware.com.tr/en/view_detay.php?id=asoftware-ios",
+   "repo": "https://github.com/alpersamur3/asoft-ios-android",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 23
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
   {
    "nome": "Tapbar",
    "descricao_curta": "Open source",
@@ -14895,14 +15252,14 @@
   {
    "nome": "Night Light",
    "descricao_curta": null,
-   "descricao_repo": null,
+   "descricao_repo": "A blue light filter app using Android Nougat's native night mode functionality",
    "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
+   "stars": 11,
+   "git_atualizado": "2016-10-21",
+   "idioma": "Java",
+   "licenca": "Apache-2.0",
    "homepage": null,
-   "repo": null,
+   "repo": "https://github.com/farmerbb/Night-Light",
    "lojas": [],
    "aparicoes": [
     {
@@ -14915,7 +15272,8 @@
    ],
    "data_ultima": "2021-07-07",
    "thumbnail": "https://i.ytimg.com/vi/gVOpNIgFQuU/hqdefault.jpg",
-   "sem_info": true
+   "sem_info": true,
+   "origem_repo": "busca"
   },
   {
    "nome": "LSPosed",
@@ -15492,14 +15850,21 @@
   {
    "nome": "Substratum",
    "descricao_curta": null,
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
+   "descricao_repo": "A substratum \"theme\" to tweak Android's resource values on recent android versions.",
+   "tags": [
+    "android",
+    "customization",
+    "overlays",
+    "root",
+    "substratum-theme",
+    "theme"
+   ],
+   "stars": 52,
+   "git_atualizado": "2025-02-25",
+   "idioma": "Kotlin",
+   "licenca": "Apache-2.0",
    "homepage": null,
-   "repo": null,
+   "repo": "https://github.com/luisbocanegra/substratum-tweaks",
    "lojas": [
     {
      "tipo": "loja:play",
@@ -15517,7 +15882,8 @@
    ],
    "data_ultima": "2021-04-14",
    "thumbnail": "https://i.ytimg.com/vi/dOTDJxY2EqE/hqdefault.jpg",
-   "sem_info": true
+   "sem_info": true,
+   "origem_repo": "busca"
   },
   {
    "nome": "LiveBoot",
@@ -15912,31 +16278,6 @@
    "thumbnail": "https://i.ytimg.com/vi/6Km1gP2Qor4/hqdefault.jpg"
   },
   {
-   "nome": "Limbo PC",
-   "descricao_curta": null,
-   "descricao_repo": "Limbo is a QEMU-based emulator for Android. It currently supports x86, ARM, PowerPC, and Sparc emulation  for Intel x86 and ARM android devices. See wiki https://virtualmachinery.weebly.com for APK download and Instructions.",
-   "tags": [],
-   "stars": 3475,
-   "git_atualizado": "2024-08-18",
-   "idioma": "Java",
-   "licenca": "GPL-2.0",
-   "homepage": "https://virtualmachinery.weebly.com",
-   "repo": "https://github.com/limboemu/limbo",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "6rTkieRnhH8",
-     "titulo": "#2 - Recomendações de Aplicativos para Android",
-     "data": "2020-11-20",
-     "thumbnail": "https://i.ytimg.com/vi/6rTkieRnhH8/hqdefault.jpg",
-     "tempo": 673
-    }
-   ],
-   "origem_repo": "manual",
-   "data_ultima": "2020-11-20",
-   "thumbnail": "https://i.ytimg.com/vi/6rTkieRnhH8/hqdefault.jpg"
-  },
-  {
    "nome": "Feedly",
    "descricao_curta": null,
    "descricao_repo": "Feedly Threat Intelligence is the leading solution to collect, analyze, and share actionable cyber threat intel like vulnerabilities, cyberattacks, threat actors, and IoCs.",
@@ -16022,38 +16363,6 @@
    ],
    "data_ultima": "2020-11-11",
    "thumbnail": "https://i.ytimg.com/vi/jwNtL6mveT0/hqdefault.jpg"
-  },
-  {
-   "nome": "SD Maid",
-   "descricao_curta": null,
-   "descricao_repo": "SD Maid 2/SE is Android's most thorough cleaning tool.",
-   "tags": [
-    "android",
-    "cleaner",
-    "cleaner-app",
-    "filemanager",
-    "sdmaid",
-    "system-cleaner"
-   ],
-   "stars": 7851,
-   "git_atualizado": "2026-10-22",
-   "idioma": "Kotlin",
-   "licenca": "GPL-3.0",
-   "homepage": "https://play.google.com/store/apps/details?id=eu.darken.sdmse",
-   "repo": "https://github.com/d4rken-org/sdmaid-se",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "BfOeDIUwH8I",
-     "titulo": "#1 - Recomendações de Aplicativos para Android",
-     "data": "2020-10-29",
-     "thumbnail": "https://i.ytimg.com/vi/BfOeDIUwH8I/hqdefault.jpg",
-     "tempo": 270
-    }
-   ],
-   "data_ultima": "2020-10-29",
-   "thumbnail": "https://i.ytimg.com/vi/BfOeDIUwH8I/hqdefault.jpg",
-   "origem_repo": "busca"
   },
   {
    "nome": "QuickPicMod",
@@ -16145,330 +16454,6 @@
    ],
    "data_ultima": "2020-10-29",
    "thumbnail": "https://i.ytimg.com/vi/BfOeDIUwH8I/hqdefault.jpg"
-  },
-  {
-   "nome": "AM (App Manager)",
-   "descricao_curta": null,
-   "descricao_repo": "A full-featured package manager and viewer for Android",
-   "tags": [
-    "material-design",
-    "package-manager",
-    "android",
-    "apks",
-    "adb"
-   ],
-   "stars": 9328,
-   "git_atualizado": "2026-10-19",
-   "idioma": "Java",
-   "licenca": "NOASSERTION",
-   "homepage": "http://muntashir.dev/AppManager/",
-   "repo": "https://github.com/MuntashirAkon/AppManager",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "BfOeDIUwH8I",
-     "titulo": "#1 - Recomendações de Aplicativos para Android",
-     "data": "2020-10-29",
-     "thumbnail": "https://i.ytimg.com/vi/BfOeDIUwH8I/hqdefault.jpg",
-     "tempo": 928
-    }
-   ],
-   "origem_repo": "manual",
-   "data_ultima": "2020-10-29",
-   "thumbnail": "https://i.ytimg.com/vi/BfOeDIUwH8I/hqdefault.jpg"
-  },
-  {
-   "nome": "cl0udly",
-   "descricao_curta": "Open source",
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
-   "homepage": null,
-   "repo": "https://github.com/mistqkw/cl0udly-mobile",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "Qcjrcpik3Jk",
-     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
-     "data": "2026-12-04",
-     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
-     "tempo": 134
-    }
-   ],
-   "data_ultima": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
-  },
-  {
-   "nome": "TextGrab",
-   "descricao_curta": "Open source",
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
-   "homepage": null,
-   "repo": "https://github.com/AhmetCanArslan/TextGrab",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "Qcjrcpik3Jk",
-     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
-     "data": "2026-12-04",
-     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
-     "tempo": 939
-    }
-   ],
-   "data_ultima": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
-  },
-  {
-   "nome": "Tessera",
-   "descricao_curta": "Open source",
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
-   "homepage": null,
-   "repo": "https://github.com/daryan044/tessera-linux",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "Qcjrcpik3Jk",
-     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
-     "data": "2026-12-04",
-     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
-     "tempo": 398
-    }
-   ],
-   "data_ultima": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
-  },
-  {
-   "nome": "Supernova Launcher",
-   "descricao_curta": "Open source",
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
-   "homepage": null,
-   "repo": "https://github.com/tanujnotes/Supernova",
-   "lojas": [
-    {
-     "tipo": "loja:fdroid",
-     "url": "https://f-droid.org/packages/com.supernova.launcher"
-    }
-   ],
-   "aparicoes": [
-    {
-     "videoId": "Qcjrcpik3Jk",
-     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
-     "data": "2026-12-04",
-     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
-     "tempo": 1148
-    }
-   ],
-   "data_ultima": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
-  },
-  {
-   "nome": "Porter",
-   "descricao_curta": "Open source, alternativa ao Shizuku",
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
-   "homepage": null,
-   "repo": "https://github.com/d4rken-org/porter",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "Qcjrcpik3Jk",
-     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
-     "data": "2026-12-04",
-     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
-     "tempo": 845
-    }
-   ],
-   "data_ultima": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
-  },
-  {
-   "nome": "OnePort",
-   "descricao_curta": null,
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
-   "homepage": null,
-   "repo": "https://github.com/StevenSteel7/OnePort",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "Qcjrcpik3Jk",
-     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
-     "data": "2026-12-04",
-     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
-     "tempo": 1216
-    }
-   ],
-   "data_ultima": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
-  },
-  {
-   "nome": "Nudge",
-   "descricao_curta": "Open source, recursos adicionais com Shizuku",
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
-   "homepage": null,
-   "repo": "https://github.com/DarkAspect1/Nudge-Edge",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "Qcjrcpik3Jk",
-     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
-     "data": "2026-12-04",
-     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
-     "tempo": 290
-    }
-   ],
-   "data_ultima": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
-  },
-  {
-   "nome": "Lumen",
-   "descricao_curta": "Open source",
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
-   "homepage": null,
-   "repo": "https://github.com/subhashhhhhh/Lumen",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "Qcjrcpik3Jk",
-     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
-     "data": "2026-12-04",
-     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
-     "tempo": 516
-    }
-   ],
-   "data_ultima": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
-  },
-  {
-   "nome": "Libreon",
-   "descricao_curta": "Open source",
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
-   "homepage": null,
-   "repo": "https://github.com/jainiakhil/Libreon",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "Qcjrcpik3Jk",
-     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
-     "data": "2026-12-04",
-     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
-     "tempo": 765
-    }
-   ],
-   "data_ultima": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
-  },
-  {
-   "nome": "Expressive Weather",
-   "descricao_curta": "Open source",
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
-   "homepage": null,
-   "repo": "https://github.com/visiuun/expressive-weather",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "Qcjrcpik3Jk",
-     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
-     "data": "2026-12-04",
-     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
-     "tempo": 353
-    }
-   ],
-   "data_ultima": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
-  },
-  {
-   "nome": "BandLock",
-   "descricao_curta": "Open source, recursos adicionais com Shizuku",
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
-   "homepage": null,
-   "repo": "https://github.com/nourddinak/BandLock",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "Qcjrcpik3Jk",
-     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
-     "data": "2026-12-04",
-     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
-     "tempo": 999
-    }
-   ],
-   "data_ultima": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
-  },
-  {
-   "nome": "ASoftware iOS",
-   "descricao_curta": "Open source (menos o sistema obviamente)",
-   "descricao_repo": null,
-   "tags": [],
-   "stars": null,
-   "git_atualizado": null,
-   "idioma": null,
-   "licenca": null,
-   "homepage": null,
-   "repo": "https://github.com/alpersamur3/asoft-ios-android",
-   "lojas": [],
-   "aparicoes": [
-    {
-     "videoId": "Qcjrcpik3Jk",
-     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
-     "data": "2026-12-04",
-     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
-     "tempo": 23
-    }
-   ],
-   "data_ultima": "2026-12-04",
-   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
   }
  ]
 }

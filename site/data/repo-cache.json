@@ -58,7 +58,7 @@
  "busca@bradybound": {
   "erro": "sem match",
   "repo_url": null,
-  "ts": "2026-10-25"
+  "ts": "2026-12-06"
  },
  "busca@camera2apiprobe": {
   "erro": "sem match",
@@ -105,7 +105,7 @@
  "busca@drivedroid": {
   "erro": "sem match",
   "repo_url": null,
-  "ts": "2026-10-25"
+  "ts": "2026-12-06"
  },
  "busca@drminfo": {
   "erro": "sem match",
@@ -263,9 +263,8 @@
   "ts": "2026-10-25"
  },
  "busca@nightlight": {
-  "erro": "sem match",
-  "repo_url": null,
-  "ts": "2026-10-25"
+  "repo_url": "https://github.com/farmerbb/Night-Light",
+  "ts": "2026-12-06"
  },
  "busca@notally": {
   "repo_url": "https://github.com/OmGodse/Notally",
@@ -390,9 +389,8 @@
   "ts": "2026-12-05"
  },
  "busca@substratum": {
-  "erro": "sem match",
-  "repo_url": null,
-  "ts": "2026-10-25"
+  "repo_url": "https://github.com/luisbocanegra/substratum-tweaks",
+  "ts": "2026-12-06"
  },
  "busca@swiftbackup": {
   "erro": "sem match",
@@ -463,7 +461,7 @@
  "busca@wallplz": {
   "erro": "sem match",
   "repo_url": null,
-  "ts": "2026-10-25"
+  "ts": "2026-12-06"
  },
  "busca@warp": {
   "erro": "sem match",
@@ -1282,6 +1280,16 @@
   "tags": [],
   "ts": "2026-10-25"
  },
+ "repo@https://github.com/AhmetCanArslan/TextGrab": {
+  "descricao_repo": "Copy anything on screen, on-device OCR for Android.",
+  "git_atualizado": "2026-12-04",
+  "homepage": null,
+  "idioma": "Kotlin",
+  "licenca": "MIT",
+  "stars": 188,
+  "tags": [],
+  "ts": "2026-12-06"
+ },
  "repo@https://github.com/Akilesh-T/ACC": {
   "descricao_repo": "System accent colour creator for Android Oreo & above",
   "git_atualizado": "2023-12-27",
@@ -1659,6 +1667,16 @@
    "scrcpy"
   ],
   "ts": "2026-10-25"
+ },
+ "repo@https://github.com/DarkAspect1/Nudge-Edge": {
+  "descricao_repo": "An app that shows edge pops/animation for side buttons, a redesigned volume slider, actions & modes panels, and edge handles inspired by a concept design is now a reality",
+  "git_atualizado": "2026-11-28",
+  "homepage": null,
+  "idioma": "Kotlin",
+  "licenca": "GPL-3.0",
+  "stars": 237,
+  "tags": [],
+  "ts": "2026-12-06"
  },
  "repo@https://github.com/DarkMooNight/Rain": {
   "descricao_repo": "🌦️ Weather application",
@@ -3112,6 +3130,16 @@
   ],
   "ts": "2026-10-25"
  },
+ "repo@https://github.com/StevenSteel7/OnePort": {
+  "descricao_repo": null,
+  "git_atualizado": "2026-11-12",
+  "homepage": null,
+  "idioma": "Java",
+  "licenca": "NOASSERTION",
+  "stars": 60,
+  "tags": [],
+  "ts": "2026-12-06"
+ },
  "repo@https://github.com/T8RIN/ImageResizer": {
   "descricao_repo": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
   "git_atualizado": "2026-10-23",
@@ -3849,6 +3877,16 @@
   "tags": [],
   "ts": "2026-10-25"
  },
+ "repo@https://github.com/alpersamur3/asoft-ios-android": {
+  "descricao_repo": "iOS in an Android app on a stock, locked phone (QEMU + a native EL0 engine). Companion of ASoftware iOS for Windows.",
+  "git_atualizado": "2026-11-29",
+  "homepage": "https://asoftware.com.tr/en/view_detay.php?id=asoftware-ios",
+  "idioma": "Java",
+  "licenca": "MIT",
+  "stars": 372,
+  "tags": [],
+  "ts": "2026-12-06"
+ },
  "repo@https://github.com/alt236/USB-Device-Info---Android": {
   "descricao_repo": "This application will provide information about almost all currently plugged-in USB devices.",
   "git_atualizado": "2024-12-09",
@@ -4242,6 +4280,16 @@
   ],
   "ts": "2026-10-25"
  },
+ "repo@https://github.com/d4rken-org/porter": {
+  "descricao_repo": "ADB access for your apps. A minimal, maintained Shizuku fork.",
+  "git_atualizado": "2026-12-05",
+  "homepage": "https://porter.darken.eu",
+  "idioma": "Kotlin",
+  "licenca": "Apache-2.0",
+  "stars": 388,
+  "tags": [],
+  "ts": "2026-12-06"
+ },
  "repo@https://github.com/d4rken-org/sdmaid-se": {
   "descricao_repo": "SD Maid 2/SE is Android's most thorough cleaning tool.",
   "git_atualizado": "2026-10-22",
@@ -4288,6 +4336,29 @@
    "shell"
   ],
   "ts": "2026-10-25"
+ },
+ "repo@https://github.com/daryan044/tessera-linux": {
+  "descricao_repo": "Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or chroot, Material You theming.",
+  "git_atualizado": "2026-11-24",
+  "homepage": "https://daryandev.me/tessera-linux/",
+  "idioma": "Kotlin",
+  "licenca": "GPL-3.0",
+  "stars": 393,
+  "tags": [
+   "android",
+   "chroot",
+   "jetpack-compose",
+   "linux",
+   "material-you",
+   "proot",
+   "termux",
+   "android-app",
+   "debian",
+   "linux-apps",
+   "linux-on-android",
+   "tessera"
+  ],
+  "ts": "2026-12-06"
  },
  "repo@https://github.com/davidtakac/bura": {
   "descricao_repo": "Modern weather app with graphs and thoughtful data visualization",
@@ -4543,6 +4614,16 @@
   "stars": null,
   "tags": [],
   "ts": "2026-10-24"
+ },
+ "repo@https://github.com/farmerbb/Night-Light": {
+  "descricao_repo": "A blue light filter app using Android Nougat's native night mode functionality",
+  "git_atualizado": "2016-10-21",
+  "homepage": null,
+  "idioma": "Java",
+  "licenca": "Apache-2.0",
+  "stars": 11,
+  "tags": [],
+  "ts": "2026-12-06"
  },
  "repo@https://github.com/fibelatti/photo-widget": {
   "descricao_repo": "Material Photo Widget is as simple as it can be: an Android home screen widget to display your favorite photos. It is a free, no-ads, open source alternative for people who want to customize their home screen.",
@@ -4914,6 +4995,16 @@
    "datamonitor"
   ],
   "ts": "2026-10-25"
+ },
+ "repo@https://github.com/jainiakhil/Libreon": {
+  "descricao_repo": "Work freely. A private, fully offline office suite for Android: no ads, no accounts, no trackers, no AI.",
+  "git_atualizado": "2026-12-04",
+  "homepage": null,
+  "idioma": "Kotlin",
+  "licenca": "GPL-3.0",
+  "stars": 135,
+  "tags": [],
+  "ts": "2026-12-06"
  },
  "repo@https://github.com/jamie-mh/AuthenticatorPro": {
   "descricao_repo": "📱 Two-Factor Authentication (2FA) client for Android + Wear OS",
@@ -5476,6 +5567,25 @@
   ],
   "ts": "2026-10-25"
  },
+ "repo@https://github.com/mistqkw/cl0udly-mobile": {
+  "descricao_repo": "cl0udly: OpenCode right on your Android phone. A full OpenCode server in the phone, charts and pictures in replies, artifacts, agent teams, skills, GitHub, phone tools. By almost. Unofficial client, beta.",
+  "git_atualizado": "2026-12-03",
+  "homepage": "https://almost-apps.vercel.app/en/download/cl0udly",
+  "idioma": "Kotlin",
+  "licenca": "MIT",
+  "stars": 96,
+  "tags": [
+   "ai-agent",
+   "android",
+   "jetpack-compose",
+   "opencode",
+   "proot",
+   "ai-coding-assistant",
+   "android-app",
+   "kotlin"
+  ],
+  "ts": "2026-12-06"
+ },
  "repo@https://github.com/mkckr0/audio-share": {
   "descricao_repo": "Audio Share can share Windows/Linux computer's audio to Android phone over network, so your phone becomes the speaker of computer. (You needn't buy a new speaker😄.)",
   "git_atualizado": "2025-05-29",
@@ -5752,6 +5862,29 @@
   "stars": 139,
   "tags": [],
   "ts": "2026-10-25"
+ },
+ "repo@https://github.com/nourddinak/BandLock": {
+  "descricao_repo": "Keep Android on fast 5 GHz / 6 GHz Wi-Fi instead of slow 2.4 GHz with the same name. Smart roaming, automatic fallback, no root, no ads. Open source.",
+  "git_atualizado": "2026-12-06",
+  "homepage": "http://bandlock.bridgeapi.top/",
+  "idioma": "Kotlin",
+  "licenca": "MIT",
+  "stars": 78,
+  "tags": [
+   "5ghz",
+   "6ghz",
+   "android",
+   "android-app",
+   "bssid",
+   "jetpack-compose",
+   "kotlin",
+   "material3",
+   "mesh-wifi",
+   "no-root",
+   "open-source",
+   "privacy"
+  ],
+  "ts": "2026-12-06"
  },
  "repo@https://github.com/oasisfeng/island": {
   "descricao_repo": "Island for Android",
@@ -6403,6 +6536,25 @@
   ],
   "ts": "2026-10-25"
  },
+ "repo@https://github.com/subhashhhhhh/Lumen": {
+  "descricao_repo": "A photo gallery for Android with the smart features of Google Photos and iPhone Photos. Nothing leaves your phone.",
+  "git_atualizado": "2026-12-04",
+  "homepage": "https://lumen-photos.app",
+  "idioma": "Kotlin",
+  "licenca": "Apache-2.0",
+  "stars": 283,
+  "tags": [
+   "android",
+   "degoogled",
+   "gallery",
+   "jetpack-compose",
+   "kotlin",
+   "on-device-ai",
+   "photos",
+   "privacy"
+  ],
+  "ts": "2026-12-06"
+ },
  "repo@https://github.com/sunilpaulmathew/De-Bloater": {
   "descricao_repo": "An application using the power of Magisk to debloat unwanted system apps!",
   "git_atualizado": "2026-05-25",
@@ -6441,6 +6593,25 @@
   "stars": 352,
   "tags": [],
   "ts": "2026-10-25"
+ },
+ "repo@https://github.com/tanujnotes/Supernova": {
+  "descricao_repo": "Open source alternative to Nova launcher.",
+  "git_atualizado": "2026-12-06",
+  "homepage": "https://f-droid.org/packages/com.supernova.launcher/",
+  "idioma": "Kotlin",
+  "licenca": "AGPL-3.0",
+  "stars": 401,
+  "tags": [
+   "android-app",
+   "cutomization",
+   "homescreen",
+   "homescreen-widgets",
+   "launcher",
+   "launcher-application",
+   "nova-launcher",
+   "nova-launcher-alternative"
+  ],
+  "ts": "2026-12-06"
  },
  "repo@https://github.com/teamclouday/AndroidMic": {
   "descricao_repo": "Use your Android phone as a microphone for your PC",
@@ -6802,6 +6973,27 @@
   "stars": 266,
   "tags": [],
   "ts": "2026-10-25"
+ },
+ "repo@https://github.com/visiuun/expressive-weather": {
+  "descricao_repo": "Beautiful, private weather app for Android with 9 interactive widgets. Material 3 Expressive, no ads, no tracking, no Google services.",
+  "git_atualizado": "2026-11-27",
+  "homepage": "https://github.com/visiuun/expressive-weather/releases/latest",
+  "idioma": "Kotlin",
+  "licenca": "NOASSERTION",
+  "stars": 35,
+  "tags": [
+   "android",
+   "jetpack-compose",
+   "kotlin",
+   "material-you",
+   "material3",
+   "open-meteo",
+   "privacy",
+   "weather",
+   "weather-app",
+   "widgets"
+  ],
+  "ts": "2026-12-06"
  },
  "repo@https://github.com/vvb2060/PackageInstaller": {
   "descricao_repo": "A lightweight yet powerful package installer for Android.",
