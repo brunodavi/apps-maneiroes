@@ -579,6 +579,32 @@ def app_key(nome, urls):
     return "nome:" + norm(nome)
 
 
+def seed_apps_from_catalog(apps_list):
+    """Indexa apps existentes para preservar metadados ao regenerar.
+
+    O gerador reconstrói o catálogo a partir dos vídeos; sem este seed, cada
+    app reaparecido era recriado do zero e perdia enriquecimento (stars, tags,
+    descricao_repo, licenca...). O seed reaproveita as entradas existentes e as
+    indexa pelas mesmas chaves usadas no merge."""
+    apps, by_base = {}, {}
+    for e in (apps_list or []):
+        base = base_name(e.get("nome") or "")
+        nbase = norm(base)
+        urls = []
+        if e.get("repo"):
+            urls.append(e["repo"])
+        for l in (e.get("lojas") or []):
+            u = (l or {}).get("url")
+            if u:
+                urls.append(u)
+        repos = [u for u in urls if classify_url(u) == "repo"]
+        key = app_key(base, urls) if repos else ("nome:" + nbase)
+        if key not in apps:
+            apps[key] = e
+        by_base.setdefault(nbase, e)
+    return apps, by_base
+
+
 # ---------------------------------------------------------------- excludes (memória negativa)
 
 def em_playlist(vid, pl_map):
@@ -1366,7 +1392,17 @@ def main():
     excludes = {} if fresh else load_excludes()
     excludes_pend, purga_cache = [], []
     excludes_dirty = False
-    videos_out, apps, by_base = [], {}, {}
+    videos_out = []
+    # semeia com o catálogo existente para NÃO perder metadados enriquecidos
+    # (stars/descricao_repo/tags/licenca...) quando --sem-repo ou quando o
+    # enriquecimento falha/varia entre rodadas.
+    if not fresh:
+        prev_cat = load_json(DATA_DIR / "apps.json")
+        apps, by_base = seed_apps_from_catalog((prev_cat or {}).get("apps") or [])
+        if apps:
+            print(f"   catálogo base: {len(apps)} apps existentes preservados")
+    else:
+        apps, by_base = {}, {}
     pulados_velhos = 0
     pulado_por_exclude = 0
     if yt_key:

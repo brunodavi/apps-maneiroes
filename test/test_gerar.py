@@ -820,5 +820,77 @@ class TestCodebergData(unittest.TestCase):
         self.assertIn("git_atualizado", info)
 
 
+class TestSeedAppsExistentes(unittest.TestCase):
+    """Regressão: regenerar o catálogo não pode apagar metadados já enriquecidos.
+
+    Bug real: o gerador começava com apps={} e recriava entradas do zero ao
+    reprocessar vídeos, zerando descricao_repo/stars/tags/licenca/etc. (e, com
+    --sem-repo, nunca re-enriquecia). Resultado: atualização automática removia
+    metadados preenchidos.
+    """
+
+    def _catalogo(self):
+        return [{
+            "nome": "TakoStats",
+            "descricao_curta": "Open source",
+            "descricao_repo": "TakoStats - Modern Android Performance Overlay and Monitor",
+            "tags": ["android", "performance"],
+            "stars": 1,
+            "git_atualizado": "2026-10-17",
+            "idioma": "Kotlin",
+            "licenca": "NOASSERTION",
+            "homepage": None,
+            "repo": "https://github.com/andikachan/TakoStats",
+            "lojas": [{"tipo": "loja:fdroid", "url": "https://f-droid.org/packages/com.tako.stats/"}],
+            "aparicoes": [{"videoId": "old1", "titulo": "v", "data": "2025-01-01", "thumbnail": "t"}],
+            "data_ultima": "2025-01-01",
+            "thumbnail": "t",
+        }, {
+            "nome": "App Sem Repo",
+            "descricao_curta": "um app",
+            "descricao_repo": None,
+            "tags": [],
+            "stars": None,
+            "git_atualizado": None,
+            "idioma": None,
+            "licenca": None,
+            "homepage": None,
+            "repo": None,
+            "lojas": [{"tipo": "loja:play", "url": "https://play.google.com/store/apps/details?id=com.exemplo.app"}],
+            "aparicoes": [{"videoId": "old2", "titulo": "v2", "data": "2025-02-01", "thumbnail": "t2"}],
+            "data_ultima": "2025-02-01",
+            "thumbnail": "t2",
+        }]
+
+    def test_preserva_enriquecimento_por_nome_base(self):
+        apps, by_base = gerar.seed_apps_from_catalog(self._catalogo())
+        nbase = gerar.norm(gerar.base_name("TakoStats"))
+        e = by_base.get(nbase)
+        self.assertIsNotNone(e, "app existente deve ser indexado por nome-base")
+        self.assertEqual(e["repo"], "https://github.com/andikachan/TakoStats")
+        self.assertEqual(e["stars"], 1)
+        self.assertEqual(e["descricao_repo"], "TakoStats - Modern Android Performance Overlay and Monitor")
+        self.assertEqual(e["idioma"], "Kotlin")
+        self.assertEqual(e["licenca"], "NOASSERTION")
+        self.assertEqual(e["tags"], ["android", "performance"])
+        # aparições existentes preservadas
+        self.assertEqual([a["videoId"] for a in e["aparicoes"]], ["old1"])
+
+    def test_preserva_app_sem_repo_por_nome(self):
+        apps, by_base = gerar.seed_apps_from_catalog(self._catalogo())
+        nbase = gerar.norm(gerar.base_name("App Sem Repo"))
+        e = by_base.get(nbase)
+        self.assertIsNotNone(e)
+        self.assertEqual(e["lojas"][0]["url"], "https://play.google.com/store/apps/details?id=com.exemplo.app")
+
+    def test_indexa_por_chave_repo_para_merge(self):
+        # quando o vídeo trouxer o mesmo repo, o merge deve achar a entrada
+        # existente (e não criar outra zerada)
+        apps, by_base = gerar.seed_apps_from_catalog(self._catalogo())
+        # a chave usada pelo gerador para repo github é repo:github.com/owner/repo
+        self.assertIn("repo:github.com/andikachan/takostats", apps)
+        self.assertEqual(apps["repo:github.com/andikachan/takostats"]["stars"], 1)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
