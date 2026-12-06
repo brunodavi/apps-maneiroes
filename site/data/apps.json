@@ -13,6 +13,18 @@
  ],
  "videos": [
   {
+   "videoId": "Qcjrcpik3Jk",
+   "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+   "url": "https://youtu.be/Qcjrcpik3Jk",
+   "data": "2026-12-04",
+   "duracao": 1358,
+   "playlists": [
+    "PLfz2Tqtsq7B8TiFdg2rnAyM7vsj3pdhUo"
+   ],
+   "origem": "playlist",
+   "n_apps": 12
+  },
+  {
    "videoId": "fPZKGseLI58",
    "titulo": "APPS MANEIRÕES pro seu ANDROID! 🔥 (Outubro 2026)",
    "url": "https://youtu.be/fPZKGseLI58",
@@ -16117,6 +16129,299 @@
    "origem_repo": "manual",
    "data_ultima": "2020-10-29",
    "thumbnail": "https://i.ytimg.com/vi/BfOeDIUwH8I/hqdefault.jpg"
+  },
+  {
+   "nome": "cl0udly",
+   "descricao_curta": "Open source",
+   "descricao_repo": null,
+   "tags": [],
+   "stars": null,
+   "git_atualizado": null,
+   "idioma": null,
+   "licenca": null,
+   "homepage": null,
+   "repo": "https://github.com/mistqkw/cl0udly-mobile",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 134
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "TextGrab",
+   "descricao_curta": "Open source",
+   "descricao_repo": null,
+   "tags": [],
+   "stars": null,
+   "git_atualizado": null,
+   "idioma": null,
+   "licenca": null,
+   "homepage": null,
+   "repo": "https://github.com/AhmetCanArslan/TextGrab",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 939
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Tessera",
+   "descricao_curta": "Open source",
+   "descricao_repo": null,
+   "tags": [],
+   "stars": null,
+   "git_atualizado": null,
+   "idioma": null,
+   "licenca": null,
+   "homepage": null,
+   "repo": "https://github.com/daryan044/tessera-linux",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 398
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Supernova Launcher",
+   "descricao_curta": "Open source",
+   "descricao_repo": null,
+   "tags": [],
+   "stars": null,
+   "git_atualizado": null,
+   "idioma": null,
+   "licenca": null,
+   "homepage": null,
+   "repo": "https://github.com/tanujnotes/Supernova",
+   "lojas": [
+    {
+     "tipo": "loja:fdroid",
+     "url": "https://f-droid.org/packages/com.supernova.launcher"
+    }
+   ],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 1148
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Porter",
+   "descricao_curta": "Open source, alternativa ao Shizuku",
+   "descricao_repo": null,
+   "tags": [],
+   "stars": null,
+   "git_atualizado": null,
+   "idioma": null,
+   "licenca": null,
+   "homepage": null,
+   "repo": "https://github.com/d4rken-org/porter",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 845
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "OnePort",
+   "descricao_curta": null,
+   "descricao_repo": null,
+   "tags": [],
+   "stars": null,
+   "git_atualizado": null,
+   "idioma": null,
+   "licenca": null,
+   "homepage": null,
+   "repo": "https://github.com/StevenSteel7/OnePort",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 1216
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Nudge",
+   "descricao_curta": "Open source, recursos adicionais com Shizuku",
+   "descricao_repo": null,
+   "tags": [],
+   "stars": null,
+   "git_atualizado": null,
+   "idioma": null,
+   "licenca": null,
+   "homepage": null,
+   "repo": "https://github.com/DarkAspect1/Nudge-Edge",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 290
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Lumen",
+   "descricao_curta": "Open source",
+   "descricao_repo": null,
+   "tags": [],
+   "stars": null,
+   "git_atualizado": null,
+   "idioma": null,
+   "licenca": null,
+   "homepage": null,
+   "repo": "https://github.com/subhashhhhhh/Lumen",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 516
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Libreon",
+   "descricao_curta": "Open source",
+   "descricao_repo": null,
+   "tags": [],
+   "stars": null,
+   "git_atualizado": null,
+   "idioma": null,
+   "licenca": null,
+   "homepage": null,
+   "repo": "https://github.com/jainiakhil/Libreon",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 765
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "Expressive Weather",
+   "descricao_curta": "Open source",
+   "descricao_repo": null,
+   "tags": [],
+   "stars": null,
+   "git_atualizado": null,
+   "idioma": null,
+   "licenca": null,
+   "homepage": null,
+   "repo": "https://github.com/visiuun/expressive-weather",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 353
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "BandLock",
+   "descricao_curta": "Open source, recursos adicionais com Shizuku",
+   "descricao_repo": null,
+   "tags": [],
+   "stars": null,
+   "git_atualizado": null,
+   "idioma": null,
+   "licenca": null,
+   "homepage": null,
+   "repo": "https://github.com/nourddinak/BandLock",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 999
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
+  },
+  {
+   "nome": "ASoftware iOS",
+   "descricao_curta": "Open source (menos o sistema obviamente)",
+   "descricao_repo": null,
+   "tags": [],
+   "stars": null,
+   "git_atualizado": null,
+   "idioma": null,
+   "licenca": null,
+   "homepage": null,
+   "repo": "https://github.com/alpersamur3/asoft-ios-android",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "Qcjrcpik3Jk",
+     "titulo": "APPS DIFERENCIADOS pro seu ANDROID! 🔥 (Dezembro 2026)",
+     "data": "2026-12-04",
+     "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg",
+     "tempo": 23
+    }
+   ],
+   "data_ultima": "2026-12-04",
+   "thumbnail": "https://i.ytimg.com/vi/Qcjrcpik3Jk/hqdefault.jpg"
   }
  ]
 }
