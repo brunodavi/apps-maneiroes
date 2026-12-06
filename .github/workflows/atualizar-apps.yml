@@ -2,7 +2,7 @@ name: Atualizar apps
 
 on:
   schedule:
-    - cron: "0 16 5 * *"   # dia 5 de cada mês, ~13h BRT
+    - cron: "0 16 7 * *"   # dia 7 de cada mês, ~13h BRT
   workflow_dispatch:        # permite rodar manualmente pela aba Actions
   push:
     branches: [master]        # publicação de ajustes no site/data
