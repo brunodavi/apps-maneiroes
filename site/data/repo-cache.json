@@ -343,8 +343,8 @@
   "ts": "2026-10-25"
  },
  "busca@sdmaid": {
-  "repo_url": "https://github.com/d4rken-org/sdmaid-se",
-  "ts": "2026-10-25"
+  "repo_url": "https://github.com/d4rken-org/sdmaid",
+  "ts": "2026-12-06"
  },
  "busca@shizuku": {
   "repo_url": "https://github.com/RikkaApps/Shizuku-API",
@@ -4288,6 +4288,23 @@
   "licenca": "Apache-2.0",
   "stars": 388,
   "tags": [],
+  "ts": "2026-12-06"
+ },
+ "repo@https://github.com/d4rken-org/sdmaid": {
+  "descricao_repo": "SD Maid is an Android app that helps you manage files and apps.",
+  "git_atualizado": "2025-03-22",
+  "homepage": "https://play.google.com/store/apps/details?id=eu.thedarken.sdm",
+  "idioma": "HTML",
+  "licenca": null,
+  "stars": 1653,
+  "tags": [
+   "android",
+   "android-app",
+   "app-manager",
+   "file-manager",
+   "sd-maid",
+   "system-cleaner"
+  ],
   "ts": "2026-12-06"
  },
  "repo@https://github.com/d4rken-org/sdmaid-se": {

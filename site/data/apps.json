@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T11:36:15Z",
+ "atualizado": "2026-12-06T11:44:40Z",
  "canal": {
   "nome": "VegaData",
   "id": "UCd2FHKnQ3ymrNhdsV9J0VmA",
@@ -16299,6 +16299,31 @@
    "thumbnail": "https://i.ytimg.com/vi/6Km1gP2Qor4/hqdefault.jpg"
   },
   {
+   "nome": "Limbo PC",
+   "descricao_curta": null,
+   "descricao_repo": "Limbo is a QEMU-based emulator for Android. It currently supports x86, ARM, PowerPC, and Sparc emulation  for Intel x86 and ARM android devices. See wiki https://virtualmachinery.weebly.com for APK download and Instructions.",
+   "tags": [],
+   "stars": 3475,
+   "git_atualizado": "2024-08-18",
+   "idioma": "Java",
+   "licenca": "GPL-2.0",
+   "homepage": "https://virtualmachinery.weebly.com",
+   "repo": "https://github.com/limboemu/limbo",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "6rTkieRnhH8",
+     "titulo": "#2 - Recomendações de Aplicativos para Android",
+     "data": "2020-11-20",
+     "thumbnail": "https://i.ytimg.com/vi/6rTkieRnhH8/hqdefault.jpg",
+     "tempo": 673
+    }
+   ],
+   "origem_repo": "manual",
+   "data_ultima": "2020-11-20",
+   "thumbnail": "https://i.ytimg.com/vi/6rTkieRnhH8/hqdefault.jpg"
+  },
+  {
    "nome": "Feedly",
    "descricao_curta": null,
    "descricao_repo": "Feedly Threat Intelligence is the leading solution to collect, analyze, and share actionable cyber threat intel like vulnerabilities, cyberattacks, threat actors, and IoCs.",
@@ -16384,6 +16409,38 @@
    ],
    "data_ultima": "2020-11-11",
    "thumbnail": "https://i.ytimg.com/vi/jwNtL6mveT0/hqdefault.jpg"
+  },
+  {
+   "nome": "SD Maid",
+   "descricao_curta": null,
+   "descricao_repo": "SD Maid is an Android app that helps you manage files and apps.",
+   "tags": [
+    "android",
+    "android-app",
+    "app-manager",
+    "file-manager",
+    "sd-maid",
+    "system-cleaner"
+   ],
+   "stars": 1653,
+   "git_atualizado": "2025-03-22",
+   "idioma": "HTML",
+   "licenca": null,
+   "homepage": "https://play.google.com/store/apps/details?id=eu.thedarken.sdm",
+   "repo": "https://github.com/d4rken-org/sdmaid",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "BfOeDIUwH8I",
+     "titulo": "#1 - Recomendações de Aplicativos para Android",
+     "data": "2020-10-29",
+     "thumbnail": "https://i.ytimg.com/vi/BfOeDIUwH8I/hqdefault.jpg",
+     "tempo": 270
+    }
+   ],
+   "origem_repo": "busca",
+   "data_ultima": "2020-10-29",
+   "thumbnail": "https://i.ytimg.com/vi/BfOeDIUwH8I/hqdefault.jpg"
   },
   {
    "nome": "QuickPicMod",
@@ -16473,6 +16530,37 @@
      "tempo": 722
     }
    ],
+   "data_ultima": "2020-10-29",
+   "thumbnail": "https://i.ytimg.com/vi/BfOeDIUwH8I/hqdefault.jpg"
+  },
+  {
+   "nome": "AM (App Manager)",
+   "descricao_curta": null,
+   "descricao_repo": "A full-featured package manager and viewer for Android",
+   "tags": [
+    "material-design",
+    "package-manager",
+    "android",
+    "apks",
+    "adb"
+   ],
+   "stars": 9328,
+   "git_atualizado": "2026-10-19",
+   "idioma": "Java",
+   "licenca": "NOASSERTION",
+   "homepage": "http://muntashir.dev/AppManager/",
+   "repo": "https://github.com/MuntashirAkon/AppManager",
+   "lojas": [],
+   "aparicoes": [
+    {
+     "videoId": "BfOeDIUwH8I",
+     "titulo": "#1 - Recomendações de Aplicativos para Android",
+     "data": "2020-10-29",
+     "thumbnail": "https://i.ytimg.com/vi/BfOeDIUwH8I/hqdefault.jpg",
+     "tempo": 928
+    }
+   ],
+   "origem_repo": "manual",
    "data_ultima": "2020-10-29",
    "thumbnail": "https://i.ytimg.com/vi/BfOeDIUwH8I/hqdefault.jpg"
   }
